@@ -8,17 +8,17 @@
   --px-per-sec: 22px;
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .15 0 0 0 0 .1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   --app-max: 1360px;
-  --lane-label: 96px;
+  --lane-label: 112px;
 }
 
-/* ---------- ground: paper, grain, two quiet blooms ---------- */
+/* ---------- ground: clinical white and pale teal, two soft blooms ---------- */
 body {
   min-height: 100dvh;
   font-size: 1.0625rem;
   background:
-    radial-gradient(28% 34% at 92% 6%, color-mix(in oklab, var(--color-accent) 8%, transparent), transparent 70%),
-    radial-gradient(24% 30% at 4% 96%, color-mix(in oklab, var(--color-accent-2) 6%, transparent), transparent 70%),
-    var(--color-paper);
+    radial-gradient(34% 40% at 92% 6%, color-mix(in oklab, var(--color-accent) 12%, transparent), transparent 70%),
+    radial-gradient(30% 36% at 4% 96%, color-mix(in oklab, var(--color-accent-2) 12%, transparent), transparent 70%),
+    linear-gradient(180deg, var(--color-sheet), var(--color-paper) 40%, var(--color-paper-2));
   background-attachment: fixed;
 }
 body::before {
@@ -28,7 +28,7 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background-image: var(--grain);
-  opacity: 0.05;
+  opacity: 0.015;
 }
 
 /* ---------- top bar ---------- */
@@ -41,7 +41,9 @@ body::before {
   justify-content: space-between;
   gap: var(--space-md);
 }
-.wordmark { font-weight: 600; letter-spacing: -0.01em; }
+.brand { display: flex; align-items: center; gap: var(--space-sm); min-width: 0; }
+.brand__logo { flex: none; width: 40px; height: 40px; color: var(--color-accent); filter: drop-shadow(0 4px 8px var(--shade-2)); }
+.wordmark { font-weight: 600; letter-spacing: -0.01em; font-size: var(--text-lg); color: var(--color-ink); }
 .bar__link {
   color: var(--color-accent);
   font-size: var(--text-sm);
@@ -113,7 +115,7 @@ body[data-state="connecting"] .call { cursor: progress; }
   transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
 }
 .call:active .call__cap { transform: translateY(1px); box-shadow: inset 0 1px 0.5px var(--hi), 0 2px 4px -2px var(--shade-3); }
-/* the ring breathes while Ayesha listens */
+/* the ring breathes while Mumtaz Ali listens */
 .call__bezel::after {
   content: "";
   position: absolute;
@@ -284,7 +286,7 @@ body[data-state="idle"] .clock { visibility: hidden; }
 
 @media (max-width: 60rem) {
   .roll { position: sticky; top: 0; z-index: var(--z-sticky); }
-  :root { --lane-label: 64px; }
+  :root { --lane-label: 84px; }
   .desk { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); padding-top: var(--space-sm); }
   .caller { position: static; padding-top: 0; }
   .caller h1 { font-size: 2.6rem; }

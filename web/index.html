@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Call Ayesha, Dr. Rehman's Clinic</title>
-  <meta name="description" content="Talk to Ayesha, a receptionist who books clinic appointments in Urdu and English." />
+  <title>Call Mumtaz Ali | Dr. Anna Bani</title>
+  <meta name="description" content="Talk to Mumtaz Ali, a receptionist who books clinic appointments in Urdu and English." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f8b8d'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='white'/%3E%3C/svg%3E" />
   <link href="https://api.fontshare.com/v2/css?f[]=ranade@400,500,600&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,20 +15,26 @@
 <body data-state="idle">
   <header class="bar">
     <div class="bar__in">
-      <p class="wordmark">Dr. Rehman's Clinic</p>
-      <a class="bar__link" href="https://github.com/Saad-Umar/urdu-voice-agent">Source on GitHub</a>
+      <div class="brand">
+        <svg class="brand__logo" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Medical cross logo">
+          <rect width="40" height="40" rx="11" fill="currentColor" />
+          <path d="M16 8h8v8h8v8h-8v8h-8v-8H8v-8h8z" fill="#fff" />
+        </svg>
+        <p class="wordmark">Dr. Anna Bani</p>
+      </div>
+      <a class="bar__link" href="https://github.com/engrmumtazali0112?tab=repositories" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
     </div>
   </header>
 
   <main class="desk">
     <section class="caller" aria-labelledby="who">
-      <h1 id="who">Ayesha</h1>
-      <p class="lead">She answers the clinic phone and books appointments, in Urdu or English.</p>
+      <h1 id="who">Mumtaz Ali</h1>
+      <p class="lead">He answers the clinic phone and books appointments, in Urdu or English.</p>
 
       <div class="control">
         <button class="call" id="call" type="button">
           <span class="call__bezel" aria-hidden="true"><span class="call__cap"></span></span>
-          <span class="call__label" id="call-label">Call Ayesha</span>
+          <span class="call__label" id="call-label">Call Mumtaz Ali</span>
         </button>
         <p class="state" id="status" role="status">Ready when you are</p>
         <p class="clock num" id="timer" aria-label="Call length">0:00</p>
@@ -42,7 +49,7 @@
       <figure class="roll" aria-label="Timeline of the call: who spoke when, and how loudly">
         <div class="roll__ruler" id="ruler" aria-hidden="true"></div>
         <div class="roll__lanes">
-          <p class="roll__name">Ayesha</p>
+          <p class="roll__name">Mumtaz Ali</p>
           <div class="lane" id="lane-bot" data-who="bot"></div>
           <p class="roll__name">You</p>
           <div class="lane" id="lane-user" data-who="user"></div>

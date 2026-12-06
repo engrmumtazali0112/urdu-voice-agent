@@ -15,8 +15,8 @@ const roll = document.querySelector(".roll");
 const STATUS = {
   idle: "Ready when you are",
   connecting: "Connecting to the clinic",
-  live: "Ayesha is listening",
-  speaking: "Ayesha is speaking",
+  live: "Mumtaz Ali is listening",
+  speaking: "Mumtaz Ali is speaking",
   ended: "Call ended",
 };
 
@@ -28,7 +28,7 @@ let frame = 0;
 let offset = 0;
 const level = { bot: 0, user: 0 };
 let audioCtx = null;
-let botMeter = null; // analyser on Ayesha's audio; the transport doesn't report her level
+let botMeter = null; // analyser on Mumtaz Ali's audio; the transport doesn't report his level
 const open = { bot: null, user: null }; // the clip being drawn on each lane
 const pending = new Map(); // transcript line id -> element waiting for English
 
@@ -184,7 +184,7 @@ function addLine({ id, role, text }) {
   li.className = "turn";
   li.dataset.who = who;
   li.innerHTML = `<p class="turn__who"></p><div><p class="turn__text"></p><p class="turn__en"></p></div>`;
-  li.querySelector(".turn__who").textContent = who === "user" ? "You" : "Ayesha";
+  li.querySelector(".turn__who").textContent = who === "user" ? "You" : "Mumtaz Ali";
   const p = li.querySelector(".turn__text");
   p.textContent = text;
   p.classList.toggle("ur", isUrdu(text));
