@@ -2,11 +2,7 @@
 
 # 🎙️ Urdu Voice Agent
 
-**Mumtaz Ali**
 
-[![GitHub](https://img.shields.io/badge/GitHub-engrmumtazali0112-181717?style=for-the-badge&logo=github)](https://github.com/engrmumtazali0112)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mumtaz_Ali-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mumtazali)
-[![Email](https://img.shields.io/badge/Email-engrmumtazali0112@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:engrmumtazali0112@gmail.com)
 
 **A phone receptionist that speaks Urdu.**
 Call the number, and *Mumtaz Ali* answers, checks which times are free and books an appointment for you, all in natural conversation.
