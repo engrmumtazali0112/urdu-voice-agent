@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Call Ayesha, Dr. Rehman's Clinic</title>
+  <meta name="description" content="Talk to Ayesha, a receptionist who books clinic appointments in Urdu and English." />
+  <link href="https://api.fontshare.com/v2/css?f[]=ranade@400,500,600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-state="idle">
+  <header class="bar">
+    <div class="bar__in">
+      <p class="wordmark">Dr. Rehman's Clinic</p>
+      <a class="bar__link" href="https://github.com/Saad-Umar/urdu-voice-agent">Source on GitHub</a>
+    </div>
+  </header>
+
+  <main class="desk">
+    <section class="caller" aria-labelledby="who">
+      <h1 id="who">Ayesha</h1>
+      <p class="lead">She answers the clinic phone and books appointments, in Urdu or English.</p>
+
+      <div class="control">
+        <button class="call" id="call" type="button">
+          <span class="call__bezel" aria-hidden="true"><span class="call__cap"></span></span>
+          <span class="call__label" id="call-label">Call Ayesha</span>
+        </button>
+        <p class="state" id="status" role="status">Ready when you are</p>
+        <p class="clock num" id="timer" aria-label="Call length">0:00</p>
+      </div>
+
+      <p class="try">Try asking for a dental check-up tomorrow morning. Headphones help.</p>
+    </section>
+
+    <section class="call-sheet" aria-labelledby="sheet-title">
+      <h2 id="sheet-title" class="visually-hidden">The call so far</h2>
+
+      <figure class="roll" aria-label="Timeline of the call: who spoke when, and how loudly">
+        <div class="roll__ruler" id="ruler" aria-hidden="true"></div>
+        <div class="roll__lanes">
+          <p class="roll__name">Ayesha</p>
+          <div class="lane" id="lane-bot" data-who="bot"></div>
+          <p class="roll__name">You</p>
+          <div class="lane" id="lane-user" data-who="user"></div>
+        </div>
+        <span class="roll__head" id="playhead" aria-hidden="true"></span>
+        <figcaption class="roll__empty" id="roll-empty">The call draws itself here as you talk.</figcaption>
+      </figure>
+
+      <ol class="said" id="lines" aria-live="polite"></ol>
+    </section>
+  </main>
+
+  <audio id="bot-audio" autoplay></audio>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

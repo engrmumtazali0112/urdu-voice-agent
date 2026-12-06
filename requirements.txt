@@ -1,0 +1,6 @@
+pipecat-ai[openai,soniox,silero,websocket,webrtc]==1.17.0
+fastapi
+uvicorn
+python-dotenv
+pytest
+tzdata
