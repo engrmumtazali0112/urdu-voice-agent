@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-engrmumtazali0112@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:engrmumtazali0112@gmail.com)
 
 **A phone receptionist that speaks Urdu.**
-Call the number, and *Ayesha* answers, checks which times are free and books an appointment for you, all in natural conversation.
+Call the number, and *Mumtaz Ali* answers, checks which times are free and books an appointment for you, all in natural conversation.
 
 <br>
 
@@ -32,25 +32,25 @@ It's a small, working starting point for **real-time voice agents over the phone
 
 <div align="center">
 
-![Booking an appointment with Ayesha in the browser demo](docs/demo.gif)
+![Booking an appointment with Mumtaz Ali in the browser demo](docs/demo.gif)
 
 </div>
 
 ```
-Caller:  Assalam-o-alaikum, kal dentist ka appointment mil sakta hai?
-Ayesha:  Ji bilkul. Kal subah gyarah baje, saarhe gyarah ya dopehar teen baje free hai. Kaun sa time theek rahega?
-Caller:  Gyarah baje.
-Ayesha:  Theek hai. Aap ka naam?
-Caller:  Ali.
-Ayesha:  Ali sahab, kal gyarah baje dental check-up. Confirm kar doon?
-Caller:  Haan.
-Ayesha:  Ho gaya. Kal gyarah baje aap ka appointment confirm hai. Aur kuch?
+Caller:      Assalam-o-alaikum, kal dentist ka appointment mil sakta hai?
+Mumtaz Ali:  Ji bilkul. Kal subah gyarah baje, saarhe gyarah ya dopehar teen baje free hai. Kaun sa time theek rahega?
+Caller:      Gyarah baje.
+Mumtaz Ali:  Theek hai. Aap ka naam?
+Caller:      Ali.
+Mumtaz Ali:  Ali sahab, kal gyarah baje dental check-up. Confirm kar doon?
+Caller:      Haan.
+Mumtaz Ali:  Ho gaya. Kal gyarah baje aap ka appointment confirm hai. Aur kuch?
 ```
 
 ## ✨ Features
 
 - 🇵🇰 **Urdu and English** speech recognition and natural Urdu speech output
-- 🗣️ **Interruptible**: callers can cut Ayesha off mid-sentence, just like a real call
+- 🗣️ **Interruptible**: callers can cut Mumtaz Ali off mid-sentence, just like a real call
 - 🛠️ **Tool-calling LLM** that never invents free slots; it asks the appointment book
 - 🌐 **Browser demo** with a live transcript, English translations and booking cards
 - ☎️ **Real phone calls** through Telnyx and a FastAPI WebSocket server
@@ -73,7 +73,7 @@ flowchart LR
 2. [Pipecat](https://github.com/pipecat-ai/pipecat) runs the conversation: voice activity detection decides when the caller has finished speaking, Soniox transcribes Urdu (and English), the LLM decides what to say, and Soniox speaks the reply.
 3. The LLM has three tools: `check_availability`, `book_appointment` and `end_call`. It never invents free slots; it asks the appointment book.
 
-Callers can interrupt Ayesha mid-sentence, just like a real call.
+Callers can interrupt Mumtaz Ali mid-sentence, just like a real call.
 
 ## 🚀 Running it
 
@@ -139,7 +139,7 @@ Then in the Telnyx portal:
 2. Create a **TeXML Application** and set its voice URL to `https://<your-tunnel-host>/texml` (POST).
 3. Assign the number to that application.
 
-Call the number and Ayesha picks up.
+Call the number and Mumtaz Ali picks up.
 
 ## 🎛️ Making it yours
 
@@ -190,8 +190,16 @@ Released under the [MIT License](LICENSE).
 
 Built on the original [urdu-voice-agent](https://github.com/Saad-Umar/urdu-voice-agent) by Saad Umar, and powered by [Pipecat](https://github.com/pipecat-ai/pipecat), [Soniox](https://soniox.com), [OpenAI](https://platform.openai.com) and [Telnyx](https://telnyx.com).
 
+<br/>
 <div align="center">
-
-Made with ❤️ by **[Mumtaz Ali](https://github.com/engrmumtazali0112)**
-
+  <b>Connect with me:</b><br><br>
+  <a href="https://github.com/engrmumtazali0112">
+    <img src="https://img.shields.io/badge/GitHub-engrmumtazali0112-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://linkedin.com/in/mumtazali">
+    <img src="https://img.shields.io/badge/LinkedIn-Mumtaz_Ali-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:engrmumtazali0112@gmail.com">
+    <img src="https://img.shields.io/badge/Email-engrmumtazali0112@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
 </div>
